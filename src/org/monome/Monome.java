@@ -32,7 +32,6 @@ public class Monome {
 		this.activeId = activeId;
 		serialoscAddress = new NetAddress(remoteAddress, remotePort);
 		osc = new OscP5(this, listenPort);
-		listenAddress = osc.ip();
 		discover();
 		addNotifyListener();
 	}
