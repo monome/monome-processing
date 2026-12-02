@@ -26,7 +26,6 @@ public abstract class Device {
 		this.port = port;
 		deviceAddress = new NetAddress(remoteAddress, port);
 		osc = new OscP5(this, listenPort);
-		listenAddress = osc.ip();
 		initDevice();
 	}
 	
